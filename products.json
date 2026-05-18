@@ -1,0 +1,62 @@
+[
+  {
+    "name": "iPhone 15 Pro",
+    "category": "smartphone",
+    "price": 1199.00
+  },
+  {
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "smartphone",
+    "price": 1299.00
+  },
+  {
+    "name": "MacBook Pro 14",
+    "category": "laptop",
+    "price": 1999.00
+  },
+  {
+    "name": "Dell XPS 13",
+    "category": "laptop",
+    "price": 1099.00
+  },
+  {
+    "name": "iPad Air",
+    "category": "tablet",
+    "price": 599.00
+  },
+  {
+    "name": "Sony WH-1000XM5",
+    "category": "audio",
+    "price": 399.99
+  },
+  {
+    "name": "Apple Watch Series 9",
+    "category": "wearable",
+    "price": 399.00
+  },
+  {
+    "name": "Amazon Echo (5th Gen)",
+    "category": "smart_home",
+    "price": 99.99
+  },
+  {
+    "name": "Nintendo Switch OLED",
+    "category": "gaming",
+    "price": 349.99
+  },
+  {
+    "name": "DJI Mini 4 Pro",
+    "category": "drone",
+    "price": 759.00
+  },
+  {
+    "name": "GoPro Hero 12",
+    "category": "camera",
+    "price": 499.99
+  },
+  {
+    "name": "Logitech MX Master 3",
+    "category": "accessory",
+    "price": 99.99
+  }
+]
